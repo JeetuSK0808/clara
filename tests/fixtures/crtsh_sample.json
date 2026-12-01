@@ -1,0 +1,18 @@
+{
+  "redcross": [
+    {"id": 1001, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "redcross.org", "name_value": "redcross.org\nwww.redcross.org", "not_before": "2026-11-01T00:00:00"},
+    {"id": 1002, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "donate.redcross.org", "name_value": "donate.redcross.org", "not_before": "2026-11-02T00:00:00"},
+    {"id": 1003, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "redcross-donate.com", "name_value": "redcross-donate.com\nwww.redcross-donate.com", "not_before": "2026-11-20T10:00:00"},
+    {"id": 1004, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "redcros.org", "name_value": "redcros.org", "not_before": "2026-11-21T10:00:00"},
+    {"id": 1005, "issuer_name": "C=BE, O=GlobalSign nv-sa, CN=GlobalSign", "common_name": "example.com", "name_value": "example.com", "not_before": "2026-11-05T00:00:00"},
+    {"id": 1006, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "redcross.help", "name_value": "redcross.help", "not_before": "2026-11-22T10:00:00"},
+    {"id": 1007, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "redcrоss.com", "name_value": "redcrоss.com\nwww.redcrоss.com", "not_before": "2026-11-23T10:00:00"},
+    {"id": 1008, "issuer_name": "C=US, O=\"VeriSign, Inc.\", CN=VeriSign Class 3", "common_name": "support.redcrossal.org", "name_value": "support.redcrossal.org", "not_before": "2012-02-29T00:00:00"},
+    {"id": 1009, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "redcrossgeorgia.org", "name_value": "redcrossgeorgia.org", "not_before": "2026-11-18T00:00:00"}
+  ],
+  "care": [
+    {"id": 2001, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "care.org", "name_value": "care.org", "not_before": "2026-11-01T00:00:00"},
+    {"id": 2002, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "care-donate.com", "name_value": "care-donate.com", "not_before": "2026-11-20T10:00:00"},
+    {"id": 2003, "issuer_name": "C=BE, O=GlobalSign nv-sa, CN=GlobalSign", "common_name": "healthcare.com", "name_value": "healthcare.com", "not_before": "2026-11-06T00:00:00"}
+  ]
+}

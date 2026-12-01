@@ -1,0 +1,13 @@
+{
+  "_comment": "Words that, next to a charity's brand, signal a donor-fraud framing (give money / verify / log in). Edit freely.",
+  "keywords": [
+    "donate", "donation", "donations", "give", "giving", "gift", "gifts",
+    "fund", "funds", "fundraiser", "fundraising", "relief", "charity",
+    "foundation", "support", "help", "aid", "emergency", "crisis", "appeal",
+    "campaign", "rescue", "save", "contribute", "pledge",
+    "secure", "verify", "verified", "verification", "account", "accounts",
+    "login", "signin", "portal", "member", "update",
+    "payment", "payments", "pay", "billing", "gateway", "checkout",
+    "official", "online", "app", "mobile", "wallet"
+  ]
+}
