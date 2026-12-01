@@ -1,5 +1,8 @@
 # CLARA
 
+[![tests](https://github.com/JeetuSK0808/clara/actions/workflows/tests.yml/badge.svg)](https://github.com/JeetuSK0808/clara/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Certificate-Log Alerting for Registrant Abuse** — a passive monitor that watches
 public Certificate Transparency logs for domains impersonating charities, so
 donor-fraud infrastructure can be caught as it is stood up.
