@@ -1,7 +1,7 @@
 """
 Where certificates come from.
 
-Default source is crt.sh, Sebastian Nerz / COMODO's public searchable mirror of
+Default source is crt.sh, Rob Stradling's public search site (run by Sectigo) for
 the Certificate Transparency logs. It is a free, public service, so CLARA is a
 polite client: one query per brand per run, a real timeout, backoff on error,
 and a generic User-Agent that carries no personal data.
